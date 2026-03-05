@@ -2,14 +2,13 @@
 
 public class CursorController : MonoBehaviour
 {
-    [Header("References")]
     public BoardManager boardManager;
+    public GameManager gameManager;
+    public CombatVisualizer combatVisualizer;
 
-    [Header("Cursor Settings")]
     public Color cursorColor = Color.yellow;
     public float cursorBorderThickness = 0.05f;
 
-    [Header("Column Selector")]
     private GameObject columnSelector;
     private int selectedTargetColumn = -1;
     private bool isSelectingColumn = false;
@@ -20,7 +19,6 @@ public class CursorController : MonoBehaviour
     public bool moveCheck = false;
     public int move = 0;
 
-    // LineRenderers del cursor
     private LineRenderer topLine;
     private LineRenderer bottomLine;
     private LineRenderer leftLine;
@@ -36,26 +34,20 @@ public class CursorController : MonoBehaviour
     {
         float cellSize = boardManager.cellSize;
 
-        // Crear 4 GameObjects, cada uno con su LineRenderer
         topLine = CreateCursorLine("Top");
         bottomLine = CreateCursorLine("Bottom");
         leftLine = CreateCursorLine("Left");
         rightLine = CreateCursorLine("Right");
 
-        // Configurar las posiciones de cada línea (en espacio local)
-        // Línea superior
         topLine.SetPosition(0, new Vector3(0, cellSize, 0));
         topLine.SetPosition(1, new Vector3(cellSize, cellSize, 0));
 
-        // Línea inferior
         bottomLine.SetPosition(0, new Vector3(0, 0, 0));
         bottomLine.SetPosition(1, new Vector3(cellSize, 0, 0));
 
-        // Línea izquierda
         leftLine.SetPosition(0, new Vector3(0, 0, 0));
         leftLine.SetPosition(1, new Vector3(0, cellSize, 0));
 
-        // Línea derecha
         rightLine.SetPosition(0, new Vector3(cellSize, 0, 0));
         rightLine.SetPosition(1, new Vector3(cellSize, cellSize, 0));
 
@@ -65,7 +57,7 @@ public class CursorController : MonoBehaviour
     LineRenderer CreateCursorLine(string name)
     {
         GameObject lineObj = new GameObject($"CursorLine_{name}");
-        lineObj.transform.SetParent(transform); // Hijo directo del cursor
+        lineObj.transform.SetParent(transform);
         lineObj.transform.localPosition = Vector3.zero;
 
         LineRenderer lr = lineObj.AddComponent<LineRenderer>();
@@ -75,7 +67,7 @@ public class CursorController : MonoBehaviour
         lr.startWidth = cursorBorderThickness;
         lr.endWidth = cursorBorderThickness;
         lr.sortingOrder = 15;
-        lr.useWorldSpace = false; // IMPORTANTE: Usar espacio local
+        lr.useWorldSpace = false;
 
         lr.positionCount = 2;
 
@@ -89,25 +81,49 @@ public class CursorController : MonoBehaviour
 
     void HandleInput()
     {
+        if (gameManager != null && gameManager.IsWaitingBeforeMatch())
+        {
+            Debug.Log("[Cursor] BLOQUEADO - Esperando antes de procesar matches iniciales");
+            return;
+        }
+
+        if (gameManager != null && gameManager.IsProcessingMatches())
+        {
+            Debug.Log("[Cursor] BLOQUEADO - Procesando matches");
+            return;
+        }
+
+        if (combatVisualizer != null && combatVisualizer.IsShowingCombat())
+        {
+            Debug.Log("[Cursor] BLOQUEADO - Mostrando combate");
+            return;
+        }
+
+        if (gameManager != null && !gameManager.start)
+        {
+            Debug.Log("[Cursor] BLOQUEADO - Juego no activo");
+            return;
+        }
+
         if (isSelectingColumn)
         {
             HandleColumnSelection();
             return;
         }
 
-        if (Input.GetKeyDown(KeyCode.LeftArrow))
+        if (Input.GetKeyDown(KeyCode.LeftArrow) || Input.GetKeyDown(KeyCode.A))
         {
             MoveCursor(-1, 0);
         }
-        else if (Input.GetKeyDown(KeyCode.RightArrow))
+        else if (Input.GetKeyDown(KeyCode.RightArrow) || Input.GetKeyDown(KeyCode.D))
         {
             MoveCursor(1, 0);
         }
-        else if (Input.GetKeyDown(KeyCode.UpArrow))
+        else if (Input.GetKeyDown(KeyCode.UpArrow) || Input.GetKeyDown(KeyCode.W))
         {
             MoveCursor(0, 1);
         }
-        else if (Input.GetKeyDown(KeyCode.DownArrow))
+        else if (Input.GetKeyDown(KeyCode.DownArrow) || Input.GetKeyDown(KeyCode.S))
         {
             MoveCursor(0, -1);
         }
@@ -131,6 +147,7 @@ public class CursorController : MonoBehaviour
             if (selectedTargetColumn < 0)
                 selectedTargetColumn = boardManager.boardWidth - 1;
             UpdateColumnSelector();
+            UpdateCursorToSelectedColumn();
         }
         else if (Input.GetKeyDown(KeyCode.RightArrow))
         {
@@ -138,6 +155,7 @@ public class CursorController : MonoBehaviour
             if (selectedTargetColumn >= boardManager.boardWidth)
                 selectedTargetColumn = 0;
             UpdateColumnSelector();
+            UpdateCursorToSelectedColumn();
         }
 
         if (Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.M))
@@ -209,11 +227,17 @@ public class CursorController : MonoBehaviour
             currentRow = columnHeight - 1;
         }
 
-        // Posicionar el cursor en la esquina inferior izquierda de la celda
         Vector3 worldPos = boardManager.GetWorldPosition(currentColumn, currentRow);
         transform.position = worldPos;
+    }
 
-        Debug.Log($"Cursor movido a columna {currentColumn}, fila {currentRow}, posición {worldPos}");
+    void UpdateCursorToSelectedColumn()
+    {
+        int targetColumnHeight = boardManager.GetColumnHeight(selectedTargetColumn);
+        int targetRow = Mathf.Max(0, targetColumnHeight);
+
+        Vector3 worldPos = boardManager.GetWorldPosition(selectedTargetColumn, targetRow);
+        transform.position = worldPos;
     }
 
     void DeleteCurrentPiece()
@@ -228,6 +252,10 @@ public class CursorController : MonoBehaviour
 
         if (deleted)
         {
+            if (AudioManager.Instance != null)
+            {
+                AudioManager.Instance.PlayDeletePiece();
+            }
             Debug.Log($"Pieza borrada en ({currentColumn}, {currentRow})");
             move++;
             moveCheck = true;
@@ -259,6 +287,11 @@ public class CursorController : MonoBehaviour
             return;
         }
 
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlayPickupPiece();
+        }
+
         isSelectingColumn = true;
         selectedTargetColumn = currentColumn;
         CreateColumnSelector();
@@ -275,27 +308,27 @@ public class CursorController : MonoBehaviour
 
         columnSelector = new GameObject("ColumnSelector");
 
-        // Crear líneas verticales en los bordes de la columna seleccionada
-        for (int row = 0; row <= boardManager.boardHeight; row++)
+        for (int side = 0; side <= 1; side++)
         {
-            GameObject lineObj = new GameObject($"SelectorLine_{row}");
+            GameObject lineObj = new GameObject($"SelectorLine_Side{side}");
             lineObj.transform.SetParent(columnSelector.transform);
 
             LineRenderer lr = lineObj.AddComponent<LineRenderer>();
             lr.material = new Material(Shader.Find("Sprites/Default"));
-            lr.startColor = new Color(0f, 1f, 1f, 0.6f);
-            lr.endColor = new Color(0f, 1f, 1f, 0.6f);
-            lr.startWidth = 0.05f;
-            lr.endWidth = 0.05f;
+            lr.startColor = new Color(0.6f, 0.8f, 1f, 0.7f);
+            lr.endColor = new Color(0.6f, 0.8f, 1f, 0.7f);
+            lr.startWidth = 0.08f;
+            lr.endWidth = 0.08f;
             lr.sortingOrder = 12;
             lr.useWorldSpace = true;
 
-            float y = boardManager.boardOrigin.y + (row * boardManager.cellSize);
-            float x = boardManager.boardOrigin.x + (selectedTargetColumn * boardManager.cellSize);
+            float x = boardManager.boardOrigin.x + (selectedTargetColumn * boardManager.cellSize) + (side * boardManager.cellSize);
+            float yStart = boardManager.boardOrigin.y;
+            float yEnd = boardManager.boardOrigin.y + (boardManager.boardHeight * boardManager.cellSize);
 
             lr.positionCount = 2;
-            lr.SetPosition(0, new Vector3(x, y, 0));
-            lr.SetPosition(1, new Vector3(x + boardManager.cellSize, y, 0));
+            lr.SetPosition(0, new Vector3(x, yStart, 0));
+            lr.SetPosition(1, new Vector3(x, yEnd, 0));
         }
 
         UpdateColumnSelector();
@@ -307,13 +340,14 @@ public class CursorController : MonoBehaviour
 
         LineRenderer[] lines = columnSelector.GetComponentsInChildren<LineRenderer>();
 
-        for (int i = 0; i < lines.Length; i++)
+        for (int side = 0; side < lines.Length && side < 2; side++)
         {
-            float y = boardManager.boardOrigin.y + (i * boardManager.cellSize);
-            float x = boardManager.boardOrigin.x + (selectedTargetColumn * boardManager.cellSize);
+            float x = boardManager.boardOrigin.x + (selectedTargetColumn * boardManager.cellSize) + (side * boardManager.cellSize);
+            float yStart = boardManager.boardOrigin.y;
+            float yEnd = boardManager.boardOrigin.y + (boardManager.boardHeight * boardManager.cellSize);
 
-            lines[i].SetPosition(0, new Vector3(x, y, 0));
-            lines[i].SetPosition(1, new Vector3(x + boardManager.cellSize, y, 0));
+            lines[side].SetPosition(0, new Vector3(x, yStart, 0));
+            lines[side].SetPosition(1, new Vector3(x, yEnd, 0));
         }
     }
 
@@ -323,9 +357,18 @@ public class CursorController : MonoBehaviour
 
         if (moved)
         {
+            if (AudioManager.Instance != null)
+            {
+                AudioManager.Instance.PlayDropPiece();
+            }
+
             Debug.Log($"Pieza movida de columna {currentColumn} a {selectedTargetColumn}");
             move++;
             moveCheck = true;
+
+            currentColumn = selectedTargetColumn;
+            int newHeight = boardManager.GetColumnHeight(currentColumn);
+            currentRow = Mathf.Max(0, newHeight - 1);
             UpdateCursorPosition();
         }
 
@@ -341,6 +384,8 @@ public class CursorController : MonoBehaviour
             Destroy(columnSelector);
             columnSelector = null;
         }
+
+        UpdateCursorPosition();
     }
 
     public int GetCurrentColumn() => currentColumn;

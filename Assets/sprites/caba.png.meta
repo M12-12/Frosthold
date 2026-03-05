@@ -1,0 +1,975 @@
+fileFormatVersion: 2
+guid: 41ae58eea0dd8d344aa233b5aeb44fd9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4644921749269646222
+    second: caba_0
+  - first:
+      213: -4487631573463284783
+    second: caba_1
+  - first:
+      213: 9222731356797589444
+    second: caba_2
+  - first:
+      213: 5232512363889885779
+    second: caba_3
+  - first:
+      213: 1746372808337053555
+    second: caba_4
+  - first:
+      213: 4550291107683655095
+    second: caba_5
+  - first:
+      213: 5238919560346891917
+    second: caba_6
+  - first:
+      213: -3339828798725795968
+    second: caba_7
+  - first:
+      213: 6276695402167487098
+    second: caba_8
+  - first:
+      213: -4548957633917225427
+    second: caba_9
+  - first:
+      213: 976922585969539270
+    second: caba_10
+  - first:
+      213: -1201328256239024694
+    second: caba_11
+  - first:
+      213: -5165844348352219069
+    second: caba_12
+  - first:
+      213: 717330455806572754
+    second: caba_13
+  - first:
+      213: 1690255932973657652
+    second: caba_14
+  - first:
+      213: 1673116822354701036
+    second: caba_15
+  - first:
+      213: -280578244993671945
+    second: caba_16
+  - first:
+      213: 1166616656342558035
+    second: caba_17
+  - first:
+      213: 1416913512435963283
+    second: caba_18
+  - first:
+      213: 3840508139306785912
+    second: caba_19
+  - first:
+      213: -2718240695892538259
+    second: caba_20
+  - first:
+      213: -3174032276747073589
+    second: caba_21
+  - first:
+      213: 4264932503981191348
+    second: caba_22
+  - first:
+      213: -8399578728798279427
+    second: caba_23
+  - first:
+      213: 5175786501387594847
+    second: caba_24
+  - first:
+      213: -8724343949389323531
+    second: caba_25
+  - first:
+      213: 3524021106905074592
+    second: caba_26
+  - first:
+      213: -7337344378188058980
+    second: caba_27
+  - first:
+      213: -676737380029084999
+    second: caba_28
+  - first:
+      213: -2836892452905856628
+    second: caba_29
+  - first:
+      213: 6512721454390210873
+    second: caba_30
+  - first:
+      213: 3585736590159462404
+    second: caba_31
+  - first:
+      213: 4021995829295526495
+    second: caba_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1300
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: caba_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 225
+        width: 1024
+        height: 1252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274fb45674ce98fb0800000000000000
+      internalID: -4644921749269646222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caba_1
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 8
+        width: 1022
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d3c4e44cdab8b1c0800000000000000
+      internalID: -4487631573463284783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caba_2
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 199
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c7d6cc0e49bdff70800000000000000
+      internalID: 9222731356797589444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caba_3
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 155
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3520f7c954e9d9840800000000000000
+      internalID: 5232512363889885779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caba_4
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 154
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 377d45601dc5c3810800000000000000
+      internalID: 1746372808337053555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caba_5
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 146
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd5a1a67a1e52f30800000000000000
+      internalID: 4550291107683655095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caba_6
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 137
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d867259459164b840800000000000000
+      internalID: 5238919560346891917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caba_7
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 147
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08f4459176b86a1d0800000000000000
+      internalID: -3339828798725795968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caba_8
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 130
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7a4581863d4b1750800000000000000
+      internalID: 6276695402167487098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caba_9
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 128
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26ff04222bded0c0800000000000000
+      internalID: -4548957633917225427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caba_10
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 122
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c835cd7ae9be8d00800000000000000
+      internalID: 976922585969539270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caba_11
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 129
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac5cb3cd056045fe0800000000000000
+      internalID: -1201328256239024694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caba_12
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 128
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 348b18b5feb3f48b0800000000000000
+      internalID: -5165844348352219069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caba_13
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 125
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d87becbf3874f900800000000000000
+      internalID: 717330455806572754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caba_14
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 128
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43e2460d0def47710800000000000000
+      internalID: 1690255932973657652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caba_15
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 130
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceaae28a2ea183710800000000000000
+      internalID: 1673116822354701036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caba_16
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 130
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc137f929f2b1cf0800000000000000
+      internalID: -280578244993671945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caba_17
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 107
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3552a5efaa7a03010800000000000000
+      internalID: 1166616656342558035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caba_18
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 107
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 395523a1553e9a310800000000000000
+      internalID: 1416913512435963283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caba_19
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 107
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87c90680ec93c4530800000000000000
+      internalID: 3840508139306785912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caba_20
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 106
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6c805b2d7ed64ad0800000000000000
+      internalID: -2718240695892538259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caba_21
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 106
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc7cdd6067293f3d0800000000000000
+      internalID: -3174032276747073589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caba_22
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 107
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b0f0da0485103b30800000000000000
+      internalID: 4264932503981191348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caba_23
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 67
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df82d0726a3be6b80800000000000000
+      internalID: -8399578728798279427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caba_24
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 66
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c2878866614d740800000000000000
+      internalID: 5175786501387594847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caba_25
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 64
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f2225ec667ece680800000000000000
+      internalID: -8724343949389323531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caba_26
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 66
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab4e029686d7e030800000000000000
+      internalID: 3524021106905074592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caba_27
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 66
+        width: 27
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9e2467b9248c2a90800000000000000
+      internalID: -7337344378188058980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caba_28
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 66
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ba432930febb96f0800000000000000
+      internalID: -676737380029084999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caba_29
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 64
+        width: 42
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c815f86385551a8d0800000000000000
+      internalID: -2836892452905856628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caba_30
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 66
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9317ef928a5d16a50800000000000000
+      internalID: 6512721454390210873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caba_31
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 59
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40043924e6813c130800000000000000
+      internalID: 3585736590159462404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caba_32
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 59
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f523345b5eff0d730800000000000000
+      internalID: 4021995829295526495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      caba_0: -4644921749269646222
+      caba_1: -4487631573463284783
+      caba_10: 976922585969539270
+      caba_11: -1201328256239024694
+      caba_12: -5165844348352219069
+      caba_13: 717330455806572754
+      caba_14: 1690255932973657652
+      caba_15: 1673116822354701036
+      caba_16: -280578244993671945
+      caba_17: 1166616656342558035
+      caba_18: 1416913512435963283
+      caba_19: 3840508139306785912
+      caba_2: 9222731356797589444
+      caba_20: -2718240695892538259
+      caba_21: -3174032276747073589
+      caba_22: 4264932503981191348
+      caba_23: -8399578728798279427
+      caba_24: 5175786501387594847
+      caba_25: -8724343949389323531
+      caba_26: 3524021106905074592
+      caba_27: -7337344378188058980
+      caba_28: -676737380029084999
+      caba_29: -2836892452905856628
+      caba_3: 5232512363889885779
+      caba_30: 6512721454390210873
+      caba_31: 3585736590159462404
+      caba_32: 4021995829295526495
+      caba_4: 1746372808337053555
+      caba_5: 4550291107683655095
+      caba_6: 5238919560346891917
+      caba_7: -3339828798725795968
+      caba_8: 6276695402167487098
+      caba_9: -4548957633917225427
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

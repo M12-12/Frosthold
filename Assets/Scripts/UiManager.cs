@@ -6,23 +6,20 @@ using UnityEngine.UIElements;
 
 public class UIManager : MonoBehaviour
 {
-    [Header("References")]
+
     public GameManager gameManager;
     public Enemy enemy;
     public MatchDetector matchDetector;
 
-    [Header("Player UI")]
     public UnityEngine.UI.Slider playerHealthBar;
     public TextMeshProUGUI playerHealthText;
     public TextMeshProUGUI playerAttackText;
     public TextMeshProUGUI playerShieldText;
 
-    [Header("Enemy UI")]
     public UnityEngine.UI.Slider enemyHealthBar;
     public TextMeshProUGUI enemyHealthText;
     public TextMeshProUGUI enemyAttackText;
 
-    [Header("Game Stats")]
     public TextMeshProUGUI enemiesDefeatedText;
     public TextMeshProUGUI turnText;
     public TextMeshProUGUI movesText;
@@ -34,7 +31,6 @@ public class UIManager : MonoBehaviour
 
     void UpdateUI()
     {
-        // Vida del jugador
         if (playerHealthBar != null)
         {
             playerHealthBar.maxValue = gameManager.playerMaxHealth;
@@ -46,7 +42,6 @@ public class UIManager : MonoBehaviour
             playerHealthText.text = $"{gameManager.playerHealth} / {gameManager.playerMaxHealth}";
         }
 
-        // Ataque y escudo del jugador
         if (playerAttackText != null)
         {
             playerAttackText.text = $"ATK: {matchDetector.attack}";
@@ -57,7 +52,6 @@ public class UIManager : MonoBehaviour
             playerShieldText.text = $"DEF: {matchDetector.shield}";
         }
 
-        // Vida del enemigo
         if (enemy != null)
         {
             if (enemyHealthBar != null)
@@ -77,7 +71,6 @@ public class UIManager : MonoBehaviour
             }
         }
 
-        // Estadísticas
         if (enemiesDefeatedText != null)
         {
             enemiesDefeatedText.text = $"Enemigos: {gameManager.enemiesDefeated}";

@@ -1,0 +1,1781 @@
+fileFormatVersion: 2
+guid: 1ffcf4d95f6731f47989e2e65e1c109c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -728035610534921769
+    second: arco_0
+  - first:
+      213: 4239481491283313962
+    second: arco_1
+  - first:
+      213: -2477167859956912146
+    second: arco_2
+  - first:
+      213: 2205618870454574038
+    second: arco_3
+  - first:
+      213: 264876961270317351
+    second: arco_4
+  - first:
+      213: -8384647886023738144
+    second: arco_5
+  - first:
+      213: -1124542622964174207
+    second: arco_6
+  - first:
+      213: 791442687604042613
+    second: arco_7
+  - first:
+      213: 9067537025991578381
+    second: arco_8
+  - first:
+      213: 6927733854684015226
+    second: arco_9
+  - first:
+      213: -1102274315852656828
+    second: arco_10
+  - first:
+      213: 7648788813260560935
+    second: arco_11
+  - first:
+      213: -4458059554832394722
+    second: arco_12
+  - first:
+      213: 5562802548727457633
+    second: arco_13
+  - first:
+      213: -2362572864242084893
+    second: arco_14
+  - first:
+      213: -6976120135121883131
+    second: arco_15
+  - first:
+      213: 8494910767569267153
+    second: arco_16
+  - first:
+      213: -2091085969099965626
+    second: arco_17
+  - first:
+      213: -1551686359376562574
+    second: arco_18
+  - first:
+      213: -1821596778784852855
+    second: arco_19
+  - first:
+      213: -9123937546511457666
+    second: arco_20
+  - first:
+      213: -1904226276317402760
+    second: arco_21
+  - first:
+      213: -1329668660628666083
+    second: arco_22
+  - first:
+      213: 5112274247620962598
+    second: arco_23
+  - first:
+      213: 7778443996504874141
+    second: arco_24
+  - first:
+      213: -5191438082469850292
+    second: arco_25
+  - first:
+      213: 6118930572052133673
+    second: arco_26
+  - first:
+      213: 1510891181839720152
+    second: arco_27
+  - first:
+      213: 988844600279321346
+    second: arco_28
+  - first:
+      213: 3385887873056915351
+    second: arco_29
+  - first:
+      213: 6647660336837776496
+    second: arco_30
+  - first:
+      213: 7200246179059228492
+    second: arco_31
+  - first:
+      213: -4162542871507633376
+    second: arco_32
+  - first:
+      213: -5008727938120624882
+    second: arco_33
+  - first:
+      213: -5846189358412879916
+    second: arco_34
+  - first:
+      213: 5249555272020409027
+    second: arco_35
+  - first:
+      213: 2768179148209260195
+    second: arco_36
+  - first:
+      213: -7433058022608285608
+    second: arco_37
+  - first:
+      213: -3651037529831041584
+    second: arco_38
+  - first:
+      213: -6456391605204121970
+    second: arco_39
+  - first:
+      213: 3605947387312499410
+    second: arco_40
+  - first:
+      213: 213961879163254391
+    second: arco_41
+  - first:
+      213: -1715816893001345658
+    second: arco_42
+  - first:
+      213: -8466201943688140900
+    second: arco_43
+  - first:
+      213: -1273378690380357826
+    second: arco_44
+  - first:
+      213: 3298198964774515923
+    second: arco_45
+  - first:
+      213: 8503887342851243322
+    second: arco_46
+  - first:
+      213: -1276329748985699463
+    second: arco_47
+  - first:
+      213: 5522064438939848222
+    second: arco_48
+  - first:
+      213: -7364886406130310307
+    second: arco_49
+  - first:
+      213: 2774970822977281606
+    second: arco_50
+  - first:
+      213: 1983453777429759777
+    second: arco_51
+  - first:
+      213: 8353185424888957394
+    second: arco_52
+  - first:
+      213: -2764829517678436209
+    second: arco_53
+  - first:
+      213: 5453796145011205589
+    second: arco_54
+  - first:
+      213: -6911064332448222811
+    second: arco_55
+  - first:
+      213: 6607023844264651940
+    second: arco_56
+  - first:
+      213: -3817940280609036214
+    second: arco_57
+  - first:
+      213: -4000605332919990711
+    second: arco_58
+  - first:
+      213: 4664134939073984602
+    second: arco_59
+  - first:
+      213: -3311430433717124949
+    second: arco_60
+  - first:
+      213: 6577407565353418535
+    second: arco_61
+  - first:
+      213: 1692080023122775066
+    second: arco_62
+  - first:
+      213: 9106246380405428605
+    second: arco_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1300
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: arco_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 221
+        width: 1024
+        height: 1304
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d93b32387f75e5f0800000000000000
+      internalID: -728035610534921769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 8
+        width: 1024
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2509cf54f9a5da30800000000000000
+      internalID: 4239481491283313962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_2
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 107
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eefe04ab4f45f9dd0800000000000000
+      internalID: -2477167859956912146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_3
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 106
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dbd7534daeeb9e10800000000000000
+      internalID: 2205618870454574038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_4
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 104
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 721c3b161380da300800000000000000
+      internalID: 264876961270317351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_5
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 107
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec33d2eb2fb3ab80800000000000000
+      internalID: -8384647886023738144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_6
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 107
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1823f674172d460f0800000000000000
+      internalID: -1124542622964174207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_7
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 107
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b28be5ee4cbfa00800000000000000
+      internalID: 791442687604042613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_8
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 104
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d031eed12ec56dd70800000000000000
+      internalID: 9067537025991578381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_9
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 104
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7a63e27c31442060800000000000000
+      internalID: 6927733854684015226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_10
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 107
+        width: 17
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44fc09e895fe3b0f0800000000000000
+      internalID: -1102274315852656828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_11
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 107
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a906096e4f52a60800000000000000
+      internalID: 7648788813260560935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_12
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 101
+        width: 27
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e16dda6647ac122c0800000000000000
+      internalID: -4458059554832394722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_13
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 101
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 167a980f17b033d40800000000000000
+      internalID: 5562802548727457633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_14
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 107
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e39fd65f74763fd0800000000000000
+      internalID: -2362572864242084893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_15
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 104
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5003c9bb2b7df2f90800000000000000
+      internalID: -6976120135121883131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_16
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 107
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d96b9bc55cf3e570800000000000000
+      internalID: 8494910767569267153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_17
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 107
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64b3ef0e368faf2e0800000000000000
+      internalID: -2091085969099965626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_18
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 107
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2767a823a7d477ae0800000000000000
+      internalID: -1551686359376562574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_19
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 107
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9847884816368b6e0800000000000000
+      internalID: -1821596778784852855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_20
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 107
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e72e5536423416180800000000000000
+      internalID: -9123937546511457666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_21
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 107
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 879e22c6a44d295e0800000000000000
+      internalID: -1904226276317402760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_22
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 107
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d194246e5611c8de0800000000000000
+      internalID: -1329668660628666083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_23
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 107
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62923db975272f640800000000000000
+      internalID: 5112274247620962598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_24
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 107
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9c51f45a9592fb60800000000000000
+      internalID: 7778443996504874141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_25
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 107
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4313f4c19e44f7b0800000000000000
+      internalID: -5191438082469850292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_26
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 107
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 927f1709feecae450800000000000000
+      internalID: 6118930572052133673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_27
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 107
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de93db5683c7f410800000000000000
+      internalID: 1510891181839720152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_28
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 107
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20b46b1cce419bd00800000000000000
+      internalID: 988844600279321346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_29
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 107
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79f3cd2d4171dfe20800000000000000
+      internalID: 3385887873056915351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_30
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 107
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0745ba40bdb314c50800000000000000
+      internalID: 6647660336837776496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_31
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 107
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f503650c96ce360800000000000000
+      internalID: 7200246179059228492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_32
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 107
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02bf37dff4dab36c0800000000000000
+      internalID: -4162542871507633376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_33
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 107
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05deb74a7c6d7ab0800000000000000
+      internalID: -5008727938120624882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_34
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 107
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d7a122c0c92edea0800000000000000
+      internalID: -5846189358412879916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_35
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 107
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca3e81e4ba2ad840800000000000000
+      internalID: 5249555272020409027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_36
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 107
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a608a3d44c8a6620800000000000000
+      internalID: 2768179148209260195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_37
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 107
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 850d0974c1978d890800000000000000
+      internalID: -7433058022608285608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_38
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 107
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d51dcce5b8e45dc0800000000000000
+      internalID: -3651037529831041584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_39
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 107
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e868ef0ea0a4666a0800000000000000
+      internalID: -6456391605204121970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_40
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 107
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2da628b2b06ea0230800000000000000
+      internalID: 3605947387312499410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_41
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 107
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776300b023528f200800000000000000
+      internalID: 213961879163254391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_42
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 107
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6855a0960a13038e0800000000000000
+      internalID: -1715816893001345658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_43
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 107
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c972fb52032028a80800000000000000
+      internalID: -8466201943688140900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_44
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 107
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f9357e3dc045ee0800000000000000
+      internalID: -1273378690380357826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_45
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 105
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d432fddb7e85cd20800000000000000
+      internalID: 3298198964774515923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_46
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 107
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3db6989b70e30670800000000000000
+      internalID: 8503887342851243322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_47
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 107
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 973a1770bd0994ee0800000000000000
+      internalID: -1276329748985699463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_48
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 104
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1e83dd995052ac40800000000000000
+      internalID: 5522064438939848222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_49
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 104
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d53ef7f95daaac990800000000000000
+      internalID: -7364886406130310307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_50
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 101
+        width: 45
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64e52a5d24da28620800000000000000
+      internalID: 2774970822977281606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_51
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 99
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1278b18a3b4a68b10800000000000000
+      internalID: 1983453777429759777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_52
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 101
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d90a7903e97ce370800000000000000
+      internalID: 8353185424888957394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_53
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 104
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f80234ec33a51a9d0800000000000000
+      internalID: -2764829517678436209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_54
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 107
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d5a9ccc2b6cfab40800000000000000
+      internalID: 5453796145011205589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_55
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 102
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a13d842b97f610a0800000000000000
+      internalID: -6911064332448222811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_56
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 107
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac2eeb4e2dd0bb50800000000000000
+      internalID: 6607023844264651940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_57
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 107
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a48a4a80b83f30bc0800000000000000
+      internalID: -3817940280609036214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_58
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 107
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94645c455aefa78c0800000000000000
+      internalID: -4000605332919990711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_59
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 104
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a583ef3f3065ab040800000000000000
+      internalID: 4664134939073984602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_60
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 104
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba08fd3b09f6b02d0800000000000000
+      internalID: -3311430433717124949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_61
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 107
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72f7bd30555a74b50800000000000000
+      internalID: 6577407565353418535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_62
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 101
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c84c5e0d97b7710800000000000000
+      internalID: 1692080023122775066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arco_63
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 107
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d71904506d2ef5e70800000000000000
+      internalID: 9106246380405428605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      arco_0: -728035610534921769
+      arco_1: 4239481491283313962
+      arco_10: -1102274315852656828
+      arco_11: 7648788813260560935
+      arco_12: -4458059554832394722
+      arco_13: 5562802548727457633
+      arco_14: -2362572864242084893
+      arco_15: -6976120135121883131
+      arco_16: 8494910767569267153
+      arco_17: -2091085969099965626
+      arco_18: -1551686359376562574
+      arco_19: -1821596778784852855
+      arco_2: -2477167859956912146
+      arco_20: -9123937546511457666
+      arco_21: -1904226276317402760
+      arco_22: -1329668660628666083
+      arco_23: 5112274247620962598
+      arco_24: 7778443996504874141
+      arco_25: -5191438082469850292
+      arco_26: 6118930572052133673
+      arco_27: 1510891181839720152
+      arco_28: 988844600279321346
+      arco_29: 3385887873056915351
+      arco_3: 2205618870454574038
+      arco_30: 6647660336837776496
+      arco_31: 7200246179059228492
+      arco_32: -4162542871507633376
+      arco_33: -5008727938120624882
+      arco_34: -5846189358412879916
+      arco_35: 5249555272020409027
+      arco_36: 2768179148209260195
+      arco_37: -7433058022608285608
+      arco_38: -3651037529831041584
+      arco_39: -6456391605204121970
+      arco_4: 264876961270317351
+      arco_40: 3605947387312499410
+      arco_41: 213961879163254391
+      arco_42: -1715816893001345658
+      arco_43: -8466201943688140900
+      arco_44: -1273378690380357826
+      arco_45: 3298198964774515923
+      arco_46: 8503887342851243322
+      arco_47: -1276329748985699463
+      arco_48: 5522064438939848222
+      arco_49: -7364886406130310307
+      arco_5: -8384647886023738144
+      arco_50: 2774970822977281606
+      arco_51: 1983453777429759777
+      arco_52: 8353185424888957394
+      arco_53: -2764829517678436209
+      arco_54: 5453796145011205589
+      arco_55: -6911064332448222811
+      arco_56: 6607023844264651940
+      arco_57: -3817940280609036214
+      arco_58: -4000605332919990711
+      arco_59: 4664134939073984602
+      arco_6: -1124542622964174207
+      arco_60: -3311430433717124949
+      arco_61: 6577407565353418535
+      arco_62: 1692080023122775066
+      arco_63: 9106246380405428605
+      arco_7: 791442687604042613
+      arco_8: 9067537025991578381
+      arco_9: 6927733854684015226
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

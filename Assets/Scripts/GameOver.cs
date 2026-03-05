@@ -33,10 +33,13 @@ public class GameOverUI : MonoBehaviour
             turnsText.text = $"Turnos: {turns}";
     }
 
-    // Botón para volver al menú principal
     public void GoToMainMenu()
     {
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlayButtonClick();
+        }
         PlayerPrefs.DeleteAll();
-        SceneManager.LoadScene("MainMenu");
+        SceneManager.LoadScene("Logueado");
     }
 }

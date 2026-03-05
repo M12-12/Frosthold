@@ -11,17 +11,19 @@ public enum PieceType
 
 public class Piece : MonoBehaviour
 {
-    [Header("Piece Data")]
     public PieceType pieceType;
     public int attack = 10;
     public int health = 30;
 
-    [Header("Visual")]
     public SpriteRenderer spriteRenderer;
 
-    [Header("Board Position")]
     public int columnIndex = -1;
     public int rowIndex = -1;
+
+    public Sprite knightSprite;
+    public Sprite archerSprite;
+    public Sprite mageSprite;
+    public Sprite wallSprite;
 
     private bool isMarkedForDeletion = false;
     private bool isMarkedForConversion = false;
@@ -34,7 +36,6 @@ public class Piece : MonoBehaviour
         }
     }
 
-    // Inicializar la pieza
     public void Initialize(PieceType type, int column, int row)
     {
         pieceType = type;
@@ -46,37 +47,31 @@ public class Piece : MonoBehaviour
         UpdateVisual();
     }
 
-    // Actualizar posición lógica
     public void UpdateBoardPosition(int column, int row)
     {
         columnIndex = column;
         rowIndex = row;
     }
 
-    // Marcar para eliminación (match vertical)
     public void MarkForDeletion()
     {
         isMarkedForDeletion = true;
     }
 
-    // Marcar para conversión a muro (match horizontal)
     public void MarkForConversion()
     {
         isMarkedForConversion = true;
     }
 
-    // Obtener si está marcada
     public bool IsMarkedForDeletion() => isMarkedForDeletion;
     public bool IsMarkedForConversion() => isMarkedForConversion;
 
-    // Limpiar marcas
     public void ClearMarks()
     {
         isMarkedForDeletion = false;
         isMarkedForConversion = false;
     }
 
-    // Convertir a muro
     public void ConvertToWall()
     {
         pieceType = PieceType.Wall;
@@ -85,25 +80,23 @@ public class Piece : MonoBehaviour
         isMarkedForConversion = false;
     }
 
-    // Actualizar visual según tipo
     private void UpdateVisual()
     {
         if (spriteRenderer == null) return;
 
-        // Colores temporales para identificar tipos
         switch (pieceType)
         {
             case PieceType.Knight:
-                spriteRenderer.color = Color.red;
+                spriteRenderer.sprite = knightSprite;
                 break;
             case PieceType.Archer:
-                spriteRenderer.color = Color.green;
+                spriteRenderer.sprite = archerSprite;
                 break;
             case PieceType.Mage:
-                spriteRenderer.color = Color.blue;
+                spriteRenderer.sprite = mageSprite;
                 break;
             case PieceType.Wall:
-                spriteRenderer.color = Color.gray;
+                spriteRenderer.sprite = wallSprite;
                 break;
             default:
                 spriteRenderer.color = Color.white;
@@ -111,7 +104,6 @@ public class Piece : MonoBehaviour
         }
     }
 
-    // Destruir la pieza
     public void DestroyPiece()
     {
         Destroy(gameObject);

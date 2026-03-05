@@ -20,6 +20,18 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Tutorial.unity
     guid: 9ffa4ab853d2b9d49a6b226badea6279
+  - enabled: 1
+    path: Assets/Scenes/Login.unity
+    guid: 660d454a427e17e46a0824a8e0c29076
+  - enabled: 1
+    path: Assets/Scenes/Logueado.unity
+    guid: 1e1817f17dcd2ec49a7967fc9376cd65
+  - enabled: 1
+    path: Assets/Scenes/Historial.unity
+    guid: c78fd939de315a346acb54586fefe33f
+  - enabled: 1
+    path: Assets/Scenes/Rankings.unity
+    guid: c364ef8094f29874d834688ac1e6ee95
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

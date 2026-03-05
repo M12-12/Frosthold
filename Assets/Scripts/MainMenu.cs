@@ -3,21 +3,30 @@ using UnityEngine.SceneManagement;
 
 public class MainMenuUI : MonoBehaviour
 {
-    // Cargar la escena de juego
     public void PlayGame()
     {
-        SceneManager.LoadScene("Game"); 
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlayButtonClick();
+        }
+        SceneManager.LoadScene("Login"); 
     }
 
-    // Cargar la escena del tutorial
     public void Tutorial()
     {
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlayButtonClick();
+        }
         SceneManager.LoadScene("Tutorial");
     }
 
-    // Salir del juego
     public void QuitGame()
     {
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlayButtonClick();
+        }
         Application.Quit();
         Debug.Log("Salir del juego");
     }

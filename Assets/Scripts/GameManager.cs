@@ -3,18 +3,16 @@ using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
-    [Header("References")]
+
     public BoardManager boardManager;
     public MatchDetector matchDetector;
     public CursorController cursorController;
     public Enemy enemy;
-    public CombatVisualizer combatVisualizer; 
+    public CombatVisualizer combatVisualizer;
 
-    [Header("Jugador")]
     public int playerMaxHealth = 25;
     public int playerHealth;
 
-    [Header("Estadísticas")]
     public int enemiesDefeated = 0;
     public int move = 0;
     public int turns = 0;
@@ -23,7 +21,7 @@ public class GameManager : MonoBehaviour
     private float waitTime = 0f;
 
     private bool isProcessingMatches = false;
-    private bool isProcessingCombat = false; 
+    private bool isProcessingCombat = false;
 
     void Start()
     {
@@ -36,7 +34,6 @@ public class GameManager : MonoBehaviour
     {
         Debug.Log("=== Inicializando juego ===");
 
-        // Resetear ataque y defensa antes del primer check
         matchDetector.attack = 0;
         matchDetector.shield = 0;
 
@@ -46,6 +43,12 @@ public class GameManager : MonoBehaviour
 
         move = 0;
         turns++;
+
+        if (GameStatsTracker.Instance != null)
+        {
+            GameStatsTracker.Instance.RegisterTurn();
+        }
+
         start = true;
         isProcessingMatches = false;
         isProcessingCombat = false;
@@ -55,7 +58,6 @@ public class GameManager : MonoBehaviour
 
     void Update()
     {
-        // Espera antes de procesar los matches iniciales
         if (waitingBeforeMatch)
         {
             waitTime -= Time.deltaTime;
@@ -68,7 +70,6 @@ public class GameManager : MonoBehaviour
             return;
         }
 
-        // NUEVO: Esperar mientras se muestra el combate
         if (isProcessingCombat)
         {
             if (combatVisualizer != null && !combatVisualizer.IsShowingCombat())
@@ -81,7 +82,6 @@ public class GameManager : MonoBehaviour
 
         if (!start) return;
 
-        // Espera a que terminen los matches
         if (isProcessingMatches)
         {
             if (!matchDetector.HasMatches())
@@ -92,16 +92,20 @@ public class GameManager : MonoBehaviour
             return;
         }
 
-        // Botón manual para terminar turno
         if (Input.GetKeyDown(KeyCode.N))
         {
             EndTurnButton();
         }
 
-        // Detectar movimientos del jugador
         if (move < 3 && cursorController.SendMoveCheck())
         {
             move++;
+
+            if (GameStatsTracker.Instance != null)
+            {
+                GameStatsTracker.Instance.RegisterMovement();
+            }
+
             Debug.Log($"Movimiento {move}");
 
             matchDetector.ProcessMatchCascade();
@@ -122,12 +126,22 @@ public class GameManager : MonoBehaviour
 
         Debug.Log("=== Fin del turno ===");
 
-        // --- Ataque y defensa ---
         int playerAttack = matchDetector.attack;
         int playerShield = matchDetector.shield;
         int enemyAttack = enemy.AttackPlayer();
 
-        // NUEVO: Mostrar secuencia de combate visual
+        if (GameStatsTracker.Instance != null)
+        {
+            if (playerAttack > 0)
+            {
+                GameStatsTracker.Instance.RegisterAttack(playerAttack);
+            }
+            if (playerShield > 0)
+            {
+                GameStatsTracker.Instance.RegisterDefense(playerShield);
+            }
+        }
+
         if (combatVisualizer != null)
         {
             isProcessingCombat = true;
@@ -135,7 +149,6 @@ public class GameManager : MonoBehaviour
         }
         else
         {
-            // Si no hay visualizador, aplicar daño directamente (modo antiguo)
             ApplyDamageDirectly(playerAttack, playerShield, enemyAttack);
             FinishTurn();
         }
@@ -157,7 +170,6 @@ public class GameManager : MonoBehaviour
 
     void FinishTurn()
     {
-        // Reiniciar ataque y defensa
         matchDetector.attack = 0;
         matchDetector.shield = 0;
 
@@ -165,15 +177,18 @@ public class GameManager : MonoBehaviour
         {
             enemiesDefeated++;
 
+            if (GameStatsTracker.Instance != null)
+            {
+                GameStatsTracker.Instance.RegisterEnemyDefeated();
+            }
+
             Debug.Log($"¡Enemigo derrotado! Total enemigos derrotados: {enemiesDefeated}");
 
-            // Hacer enemigo más fuerte
             enemy.maxHealth += 2;
             enemy.attackPower += 1;
             enemy.ResetEnemy();
         }
 
-        // --- Inicializar nuevo turno si el jugador sigue vivo ---
         if (playerHealth > 0)
         {
             move = 0;
@@ -187,6 +202,12 @@ public class GameManager : MonoBehaviour
             {
                 Debug.Log($"¡Has sido derrotado! Enemigos derrotados en total: {enemiesDefeated}");
 
+                if (GameStatsTracker.Instance != null)
+                {
+                    GameStatsTracker.Instance.PrintStats();
+                    GameStatsTracker.Instance.SendDataToServer();
+                }
+
                 GameOverUI gameOverUI = FindFirstObjectByType<GameOverUI>();
                 if (gameOverUI != null)
                 {
@@ -196,15 +217,29 @@ public class GameManager : MonoBehaviour
                 PlayerPrefs.SetInt("EnemiesDefeated", enemiesDefeated);
                 PlayerPrefs.SetInt("Turns", turns);
 
-                // Cargar la escena GameOver
-                SceneManager.LoadScene("GameOver");
+                Invoke(nameof(LoadGameOverScene), 1f);
             }
         }
+    }
+
+    void LoadGameOverScene()
+    {
+        SceneManager.LoadScene("GameOver");
     }
 
     public void EndTurnButton()
     {
         if (!start) return;
         EndTurn();
+    }
+
+    public bool IsWaitingBeforeMatch()
+    {
+        return waitingBeforeMatch;
+    }
+
+    public bool IsProcessingMatches()
+    {
+        return isProcessingMatches;
     }
 }

@@ -12,7 +12,6 @@ public class Enemy : MonoBehaviour
         currentHealth = maxHealth;
     }
 
-    // Recibe daño, devuelve el daño que realmente se aplica
     public int TakeDamage(int damage)
     {
         int damageTaken = Mathf.Max(damage, 0);
@@ -23,7 +22,6 @@ public class Enemy : MonoBehaviour
         return damageTaken;
     }
 
-    // Ataca al jugador
     public int AttackPlayer()
     {
         Debug.Log($"{enemyName} ataca con {attackPower} de daño");
