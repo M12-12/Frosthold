@@ -1,59 +1,94 @@
 # Frosthold 1.0
 
-## 📋 Requisitos Previos
+## Requisitos Previos
 
 ### Java 17 (Obligatorio para el Backend)
 
-Antes de ejecutar el servidor, **debes descargar e instalar Java 17**:
+Antes de ejecutar el servidor es necesario tener instalado **Java 17**.
 
-1. Descarga Java 17 desde: [Oracle JDK 17](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html) o [OpenJDK 17](https://jdk.java.net/17/)
-2. Instala siguiendo las instrucciones del instalador
-3. Verifica la instalación en terminal:
-   ```bash
-   java -version
-   ```
-   Deberías ver algo como: `java version "17.x.x"`
+1. Descarga Java 17 desde uno de los siguientes enlaces:
 
----
+   * https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html
+   * https://jdk.java.net/17/
 
-## 🚀 Cómo Ejecutar el Servidor (Backend)
+2. Instala Java siguiendo las instrucciones del instalador.
 
-### Desde Terminal/CMD
+3. Verifica la instalación desde la terminal:
 
-1. **Navega a la carpeta donde esté el JAR:**
-   ```bash
-   cd ruta/a/tu/carpeta
-   ```
+```bash
+java -version
+```
 
-2. **Ejecuta el servidor:**
-   ```bash
-   java -jar frosthold-1.0.0.jar
-   ```
+Deberías ver una salida similar a:
 
-3. **El servidor estará disponible en:**
-   ```
-   http://localhost:8080
-   ```
-
-### ✅ Verificación
-Si ves mensajes como "Server started" o similar, significa que el servidor está corriendo correctamente en el puerto 8080.
+```
+java version "17.x.x"
+```
 
 ---
 
-## 📦 Descarga del Proyecto
+## Ejecución del Servidor (Backend)
 
-El proyecto completo (incluyendo la build de Unity) está disponible en **[Releases](https://github.com/M12-12/Frosthold/releases)**
+### Desde Terminal o CMD
 
-Descarga el archivo `Frosthold 1.0.zip` y descomprímelo.
+1. Navega hasta la carpeta donde se encuentre el archivo `.jar`:
+
+```bash
+cd ruta/a/tu/carpeta
+```
+
+2. Ejecuta el servidor con el siguiente comando:
+
+```bash
+java -jar frosthold-1.0.0.jar
+```
+
+3. Una vez iniciado, el servidor estará disponible en:
+
+```
+http://localhost:8080
+```
 
 ---
 
-## ⚠️ Notas Importantes
+## Verificación del Servidor
 
-- Asegúrate de tener Java 17 instalado antes de ejecutar el JAR
-- El puerto 8080 debe estar disponible (no estar en uso por otra aplicación)
-- Si necesitas cambiar el puerto, consulta la documentación del proyecto
+Si en la consola aparecen mensajes indicando que el servidor ha iniciado correctamente (por ejemplo, "Server started" o mensajes similares), significa que el backend está funcionando en el puerto **8080**.
 
 ---
 
-**¡Listo para usar! 🎮**
+## Cómo Detener el Servidor
+
+Para detener la ejecución del servidor desde la terminal:
+
+Presiona:
+
+```
+Ctrl + C
+```
+
+---
+
+## Descarga del Proyecto
+
+El proyecto completo, incluyendo la build del juego desarrollada con Unity, está disponible en la sección **Releases** del repositorio.
+
+Descarga el archivo:
+
+```
+Frosthold 1.0.zip
+```
+
+y descomprímelo en tu equipo para ejecutar el juego.
+
+---
+
+## Notas Importantes
+
+* Es necesario tener **Java 17** instalado antes de ejecutar el servidor.
+* El **puerto 8080** debe estar disponible y no estar siendo utilizado por otra aplicación.
+* Si es necesario cambiar el puerto del servidor, consulta la documentación o la configuración del proyecto.
+
+---
+
+El proyecto está listo para su ejecución una vez cumplidos los requisitos anteriores.

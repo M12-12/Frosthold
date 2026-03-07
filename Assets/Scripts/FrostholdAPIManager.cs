@@ -5,15 +5,16 @@ using System.Collections.Generic;
 using System.Text;
 using System;
 
-
 public class FrostholdAPIManager : MonoBehaviour
 {
     public static FrostholdAPIManager Instance { get; private set; }
 
     private const string BASE_URL = "http://localhost:8080/api";
 
+    [Header("Configuración")]
     public bool useAPI = true;
 
+    [Header("Sesión Actual")]
     public string currentUser = "";
     public int currentUserId = -1;
     public bool isLoggedIn = false;
@@ -73,7 +74,7 @@ public class FrostholdAPIManager : MonoBehaviour
         public int turnos;
         public int enemigos;
         public int movimientos;
-        public string fecha;
+        public string fecha; 
     }
 
     [Serializable]
@@ -97,6 +98,7 @@ public class FrostholdAPIManager : MonoBehaviour
 
     #region Autenticación
 
+    
     public IEnumerator RegisterUser(string usuario, string contrasena, Action<bool, string> callback)
     {
         if (!useAPI)
@@ -121,7 +123,7 @@ public class FrostholdAPIManager : MonoBehaviour
             if (webRequest.result == UnityWebRequest.Result.Success)
             {
                 APIResponse response = JsonUtility.FromJson<APIResponse>(webRequest.downloadHandler.text);
-                
+
                 if (response.success)
                 {
                     Debug.Log($"[API] Usuario registrado exitosamente: {response.message}");
@@ -135,9 +137,9 @@ public class FrostholdAPIManager : MonoBehaviour
             }
             else
             {
-                string error = $"Error de conexión: {webRequest.error}";
-                Debug.LogError($"[API] {error}");
-                callback?.Invoke(false, error);
+                string mensajeError = ObtenerMensajeErrorConexion(webRequest);
+                Debug.LogError($"[API] Error técnico: {webRequest.error}");
+                callback?.Invoke(false, mensajeError);
             }
         }
     }
@@ -169,7 +171,7 @@ public class FrostholdAPIManager : MonoBehaviour
             if (webRequest.result == UnityWebRequest.Result.Success)
             {
                 APIResponse response = JsonUtility.FromJson<APIResponse>(webRequest.downloadHandler.text);
-                
+
                 if (response.success)
                 {
                     currentUser = response.usuario;
@@ -187,13 +189,14 @@ public class FrostholdAPIManager : MonoBehaviour
             }
             else
             {
-                string error = $"Error de conexión: {webRequest.error}";
-                Debug.LogError($"[API] {error}");
-                callback?.Invoke(false, error);
+                string mensajeError = ObtenerMensajeErrorConexion(webRequest);
+                Debug.LogError($"[API] Error técnico: {webRequest.error}");
+                callback?.Invoke(false, mensajeError);
             }
         }
     }
 
+   
     public void Logout()
     {
         currentUser = "";
@@ -206,9 +209,10 @@ public class FrostholdAPIManager : MonoBehaviour
 
     #region Datos de Partida
 
+   
     public IEnumerator SaveGameData(
-        int turnos, 
-        int enemigos, 
+        int turnos,
+        int enemigos,
         int movimientos,
         int ataques,
         int defensas,
@@ -224,6 +228,7 @@ public class FrostholdAPIManager : MonoBehaviour
             yield break;
         }
 
+        // Crear datos de partida
         PartidaData partidaData = new PartidaData
         {
             turnos = turnos,
@@ -269,7 +274,7 @@ public class FrostholdAPIManager : MonoBehaviour
             if (webRequest.result == UnityWebRequest.Result.Success)
             {
                 APIResponse response = JsonUtility.FromJson<APIResponse>(webRequest.downloadHandler.text);
-                
+
                 if (response.success)
                 {
                     Debug.Log($"[API] Partida guardada exitosamente - ID: {response.partidaId}");
@@ -283,9 +288,9 @@ public class FrostholdAPIManager : MonoBehaviour
             }
             else
             {
-                string error = $"Error de conexión: {webRequest.error}";
-                Debug.LogError($"[API] {error}");
-                callback?.Invoke(false, error);
+                string mensajeError = ObtenerMensajeErrorConexion(webRequest);
+                Debug.LogError($"[API] Error técnico: {webRequest.error}");
+                callback?.Invoke(false, mensajeError);
             }
         }
     }
@@ -317,9 +322,9 @@ public class FrostholdAPIManager : MonoBehaviour
             }
             else
             {
-                string error = $"Error de conexión: {webRequest.error}";
-                Debug.LogError($"[API] {error}");
-                callback?.Invoke(false, error);
+                string mensajeError = ObtenerMensajeErrorConexion(webRequest);
+                Debug.LogError($"[API] Error técnico: {webRequest.error}");
+                callback?.Invoke(false, mensajeError);
             }
         }
     }
@@ -347,9 +352,9 @@ public class FrostholdAPIManager : MonoBehaviour
             }
             else
             {
-                string error = $"Error de conexión: {webRequest.error}";
-                Debug.LogError($"[API] {error}");
-                callback?.Invoke(false, error);
+                string mensajeError = ObtenerMensajeErrorConexion(webRequest);
+                Debug.LogError($"[API] Error técnico: {webRequest.error}");
+                callback?.Invoke(false, mensajeError);
             }
         }
     }
@@ -377,9 +382,9 @@ public class FrostholdAPIManager : MonoBehaviour
             }
             else
             {
-                string error = $"Error de conexión: {webRequest.error}";
-                Debug.LogError($"[API] {error}");
-                callback?.Invoke(false, error);
+                string mensajeError = ObtenerMensajeErrorConexion(webRequest);
+                Debug.LogError($"[API] Error técnico: {webRequest.error}");
+                callback?.Invoke(false, mensajeError);
             }
         }
     }
@@ -406,23 +411,22 @@ public class FrostholdAPIManager : MonoBehaviour
             }
             else
             {
-                callback?.Invoke(false, webRequest.error);
+                string mensajeError = ObtenerMensajeErrorConexion(webRequest);
+                Debug.LogError($"[API] Error técnico: {webRequest.error}");
+                callback?.Invoke(false, mensajeError);
             }
         }
     }
 
     public IEnumerator GetMyRank(Action<bool, string> callback)
     {
-       
-        Debug.Log($"useAPI: {useAPI}");
-        Debug.Log($"isLoggedIn: {isLoggedIn}");
-        Debug.Log($"currentUser: '{currentUser}'");
+        Debug.Log($"[API] GetMyRank - useAPI: {useAPI}, isLoggedIn: {isLoggedIn}, currentUser: '{currentUser}'");
 
         if (!useAPI || !isLoggedIn)
         {
             string razon = !useAPI ? "API desactivada" : "No hay sesión";
-            Debug.LogError($"✗ GetMyRank CANCELADO - Razón: {razon}");
-            callback?.Invoke(false, "No hay sesión");
+            Debug.LogWarning($"[API] GetMyRank cancelado - Razón: {razon}");
+            callback?.Invoke(false, "No hay sesión activa");
             yield break;
         }
 
@@ -431,31 +435,25 @@ public class FrostholdAPIManager : MonoBehaviour
 
         using (UnityWebRequest webRequest = UnityWebRequest.Get(url))
         {
-            Debug.Log("[API] → Enviando petición...");
+            Debug.Log("[API] Enviando petición...");
             yield return webRequest.SendWebRequest();
 
-            Debug.Log($"[API] ← Respuesta recibida");
-            Debug.Log($"[API] Código HTTP: {webRequest.responseCode}");
-            Debug.Log($"[API] Estado: {webRequest.result}");
-            Debug.Log($"[API] Error (si hay): {webRequest.error}");
+            Debug.Log($"[API] Respuesta recibida - Código HTTP: {webRequest.responseCode}, Estado: {webRequest.result}");
 
             if (webRequest.result == UnityWebRequest.Result.Success)
             {
-                Debug.Log($"[API] ✓ SUCCESS");
-                Debug.Log($"[API] JSON completo: {webRequest.downloadHandler.text}");
+                Debug.Log($"[API] SUCCESS - JSON: {webRequest.downloadHandler.text}");
                 callback?.Invoke(true, webRequest.downloadHandler.text);
             }
             else
             {
-                Debug.LogError($"[API] ✗ FALLO");
-                Debug.LogError($"[API] Error: {webRequest.error}");
+                string mensajeError = ObtenerMensajeErrorConexion(webRequest);
+                Debug.LogError($"[API] Error técnico: {webRequest.error}");
                 Debug.LogError($"[API] Respuesta: {webRequest.downloadHandler?.text}");
-                callback?.Invoke(false, webRequest.error);
+                callback?.Invoke(false, mensajeError);
             }
         }
-
     }
-
 
     #endregion
 
@@ -464,13 +462,82 @@ public class FrostholdAPIManager : MonoBehaviour
     private UnityWebRequest CreatePostRequest(string url, string json)
     {
         byte[] bodyRaw = Encoding.UTF8.GetBytes(json);
-        
+
         UnityWebRequest request = new UnityWebRequest(url, "POST");
         request.uploadHandler = new UploadHandlerRaw(bodyRaw);
         request.downloadHandler = new DownloadHandlerBuffer();
         request.SetRequestHeader("Content-Type", "application/json");
-        
+
         return request;
+    }
+
+    private string ObtenerMensajeErrorConexion(UnityWebRequest webRequest)
+    {
+        string errorTecnico = webRequest.error ?? "";
+        long codigoHTTP = webRequest.responseCode;
+
+        // Intentar obtener mensaje del servidor si existe
+        if (!string.IsNullOrEmpty(webRequest.downloadHandler?.text))
+        {
+            try
+            {
+                APIResponse response = JsonUtility.FromJson<APIResponse>(webRequest.downloadHandler.text);
+                if (!string.IsNullOrEmpty(response.message))
+                {
+                    return response.message;
+                }
+            }
+            catch
+            {
+                // Continuar con mensajes genéricos
+            }
+        }
+
+        if (errorTecnico.Contains("Connection refused") ||
+            errorTecnico.Contains("Cannot connect") ||
+            errorTecnico.Contains("Failed to connect"))
+        {
+            return "No se puede conectar al servidor.\n¿Está el backend ejecutándose?";
+        }
+
+        if (errorTecnico.Contains("timeout") || errorTecnico.Contains("Timeout"))
+        {
+            return "El servidor tardó demasiado en responder.\nInténtalo de nuevo.";
+        }
+
+        if (errorTecnico.Contains("Could not resolve host") ||
+            errorTecnico.Contains("Name or service not known"))
+        {
+            return "No se encuentra el servidor.\nVerifica que el backend esté ejecutándose.";
+        }
+
+        if (errorTecnico.Contains("No route to host"))
+        {
+            return "No se puede alcanzar el servidor.\nVerifica la dirección del backend.";
+        }
+
+        // Errores HTTP específicos
+        switch (codigoHTTP)
+        {
+            case 400:
+                return "Datos inválidos.\nVerifica la información enviada.";
+            case 401:
+                return "No autorizado.\nVerifica tus credenciales.";
+            case 404:
+                return "Servicio no encontrado.\n¿El backend está actualizado?";
+            case 409:
+                return "Conflicto con datos existentes.";
+            case 500:
+                return "Error en el servidor.\nInténtalo más tarde.";
+            case 503:
+                return "El servidor no está disponible.\nInténtalo más tarde.";
+            default:
+                if (!string.IsNullOrEmpty(errorTecnico))
+                {
+                    return "Error de conexión.\nVerifica que el backend esté ejecutándose.";
+                }
+                return "Error desconocido.\nPor favor, inténtalo de nuevo.";
+        }
     }
 
     #endregion

@@ -27,26 +27,57 @@ public class AuthController {
         this.usuarioDAO = usuarioDAO;
     }
     
+    /**
+     * Endpoint para registrar un nuevo usuario
+     * POST /api/auth/register
+     */
     @PostMapping("/register")
     public ResponseEntity<Map<String, Object>> register(@Valid @RequestBody RegisterRequest request) {
         Map<String, Object> response = new HashMap<>();
         
         try {
+            // Validar campos vacíos
+            if (request.getUsuario() == null || request.getUsuario().trim().isEmpty()) {
+                response.put("success", false);
+                response.put("message", "Por favor, introduce un nombre de usuario");
+                return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(response);
+            }
+            
+            if (request.getContrasena() == null || request.getContrasena().isEmpty()) {
+                response.put("success", false);
+                response.put("message", "Por favor, introduce una contraseña");
+                return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(response);
+            }
+            
+            // Validar longitud mínima
+            if (request.getUsuario().length() < 3) {
+                response.put("success", false);
+                response.put("message", "El usuario debe tener al menos 3 caracteres");
+                return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(response);
+            }
+            
+            if (request.getContrasena().length() < 6) {
+                response.put("success", false);
+                response.put("message", "La contraseña debe tener al menos 6 caracteres");
+                return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(response);
+            }
+            
+            // Verificar si el usuario ya existe
             if (usuarioDAO.existsByNombre(request.getUsuario())) {
                 response.put("success", false);
-                response.put("message", "El nombre de usuario ya está registrado");
+                response.put("message", "Este nombre de usuario ya está en uso.\nPrueba con otro.");
                 return ResponseEntity.status(HttpStatus.CONFLICT).body(response);
             }
             
+            // Crear usuario
             String hashedPassword = HashUtil.hashPassword(request.getContrasena());
-            
             Usuario nuevoUsuario = new Usuario(request.getUsuario(), hashedPassword);
             usuarioDAO.save(nuevoUsuario);
             
             logger.info("Usuario registrado exitosamente: {}", request.getUsuario());
             
             response.put("success", true);
-            response.put("message", "Usuario registrado exitosamente");
+            response.put("message", "¡Cuenta creada!\nYa puedes iniciar sesión.");
             response.put("userId", nuevoUsuario.getId());
             response.put("usuario", nuevoUsuario.getNombre());
             
@@ -55,7 +86,7 @@ public class AuthController {
         } catch (Exception e) {
             logger.error("Error al registrar usuario", e);
             response.put("success", false);
-            response.put("message", "Error al registrar usuario: " + e.getMessage());
+            response.put("message", "Hubo un problema al crear tu cuenta.\nPor favor, inténtalo de nuevo.");
             return ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR).body(response);
         }
     }
@@ -69,26 +100,45 @@ public class AuthController {
         Map<String, Object> response = new HashMap<>();
         
         try {
+            // Validar campos vacíos
+            if (request.getUsuario() == null || request.getUsuario().trim().isEmpty()) {
+                response.put("success", false);
+                response.put("message", "Por favor, introduce tu nombre de usuario");
+                return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(response);
+            }
+            
+            if (request.getContrasena() == null || request.getContrasena().isEmpty()) {
+                response.put("success", false);
+                response.put("message", "Por favor, introduce tu contraseña");
+                return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(response);
+            }
+            
+            // Buscar usuario
             Usuario usuario = usuarioDAO.findByNombre(request.getUsuario());
             
             if (usuario == null) {
                 response.put("success", false);
-                response.put("message", "Usuario no encontrado");
-                return ResponseEntity.status(HttpStatus.UNAUTHORIZED).body(response);
+                response.put("message", "Este usuario no existe.\n¿Quieres registrarte?");
+                return ResponseEntity.status(HttpStatus.NOT_FOUND).body(response);
             }
             
-            boolean passwordMatch = HashUtil.verifyPassword(request.getContrasena(), usuario.getContrasenaHash());
+            // Verificar contraseña
+            boolean passwordMatch = HashUtil.verifyPassword(
+                request.getContrasena(), 
+                usuario.getContrasenaHash()
+            );
             
             if (!passwordMatch) {
                 response.put("success", false);
-                response.put("message", "Contraseña incorrecta");
+                response.put("message", "Contraseña incorrecta.\nInténtalo de nuevo.");
                 return ResponseEntity.status(HttpStatus.UNAUTHORIZED).body(response);
             }
             
+            // Login exitoso
             logger.info("Login exitoso para usuario: {}", request.getUsuario());
             
             response.put("success", true);
-            response.put("message", "Login exitoso");
+            response.put("message", "¡Bienvenido de nuevo, " + usuario.getNombre() + "!");
             response.put("userId", usuario.getId());
             response.put("usuario", usuario.getNombre());
             
@@ -97,11 +147,15 @@ public class AuthController {
         } catch (Exception e) {
             logger.error("Error en login", e);
             response.put("success", false);
-            response.put("message", "Error en login: " + e.getMessage());
+            response.put("message", "Hubo un problema al iniciar sesión.\nPor favor, inténtalo de nuevo.");
             return ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR).body(response);
         }
     }
     
+    /**
+     * Verificar si un usuario existe
+     * GET /api/auth/check/{usuario}
+     */
     @GetMapping("/check/{usuario}")
     public ResponseEntity<Map<String, Object>> checkUser(@PathVariable String usuario) {
         Map<String, Object> response = new HashMap<>();
@@ -109,11 +163,18 @@ public class AuthController {
         try {
             boolean exists = usuarioDAO.existsByNombre(usuario);
             response.put("exists", exists);
+            
+            if (exists) {
+                response.put("message", "Este nombre de usuario ya está en uso");
+            } else {
+                response.put("message", "Este nombre de usuario está disponible");
+            }
+            
             return ResponseEntity.ok(response);
             
         } catch (Exception e) {
             logger.error("Error al verificar usuario", e);
-            response.put("error", "Error al verificar usuario");
+            response.put("error", "No se pudo verificar el usuario.\nInténtalo de nuevo.");
             return ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR).body(response);
         }
     }
